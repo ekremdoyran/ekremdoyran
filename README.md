@@ -2,13 +2,6 @@
   <img src="profile-banner-aed.png" alt="Abdullah Ekrem Doyran" width="100%" />
 </p>
 
-<h3 align="center">Code. Software. Prototype. Logic.</h3>
-
-
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=a-ekrem-doyran&label=Profile%20views&color=000000&style=flat-square" alt="a-ekrem-doyran" /> 
-</p>
-
 ---
 
 ### 💻 About Me
