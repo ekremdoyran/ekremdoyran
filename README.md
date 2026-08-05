@@ -5,6 +5,9 @@
 ---
 
 ### 💻 About Me
+
+* a computer engineering student.
+  
 I engineer systems at the intersection of software and hardware. My focus is on creating minimalist, efficient, and robust solutions—whether that involves designing full-stack web architectures or calibrating physical hardware for industrial production.
 
 🔭 **What I've Built & Currently Working On:**
