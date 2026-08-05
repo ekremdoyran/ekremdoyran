@@ -5,15 +5,15 @@
 ---
 
 ### 💻 About Me
-
-* a computer engineering student.
+ 
+ a computer engineering student.
   
 I engineer systems at the intersection of software and hardware. My focus is on creating minimalist, efficient, and robust solutions—whether that involves designing full-stack web architectures or calibrating physical hardware for industrial production.
 
 🔭 **What I've Built & Currently Working On:**
-    * Developing control systems and programming embedded hardware for autonomous vehicles.
-    * Designing and building full-stack architectures and scalable SaaS tools.
-    * Executing industrial prototyping and hardware-level manufacturing processes.
+* Developing control systems and programming embedded hardware for autonomous vehicles.
+* Designing and building full-stack architectures and scalable SaaS tools.
+* Executing industrial prototyping and hardware-level manufacturing processes.
 
 ---
 
