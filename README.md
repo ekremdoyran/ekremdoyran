@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="profile-banner-aed.png" alt="Abdullah Ekrem Doyran" width="100%" />
-</p>
-
----
-
 ### 💻 About Me
  
  a computer engineering student.
