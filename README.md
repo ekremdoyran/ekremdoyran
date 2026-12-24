@@ -8,7 +8,7 @@ Currently in my 3rd year, leading software development for the **TALAY** underwa
 
 ![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=A8B9CC)
 ![C++](https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=659AD2)
-![C#](https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=dotnet&logoColor=512BD4)
+![C#](https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=dotnet&logoColor=A78BFA)
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933)
