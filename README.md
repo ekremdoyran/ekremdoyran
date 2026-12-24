@@ -1,42 +1,20 @@
-### 💻 About Me
- 
- a computer engineering student.
-  
-I engineer systems at the intersection of software and hardware. My focus is on creating minimalist, efficient, and robust solutions whether that involves designing full-stack web architectures or calibrating physical hardware for industrial production.
+### About Me
 
-🔭 **What I've Built & Currently Working On:**
-* Developing control systems and programming embedded hardware for autonomous vehicles.
-* Designing and building full-stack architectures and scalable SaaS tools.
-* Executing industrial prototyping and hardware-level manufacturing processes.
+Currently in my 3rd year, leading software development for the **TALAY** underwater rocket team and building web applications in team settings. I also founded and lead the **OSTİM Tech Advanced Technology Community**, coordinating student engineering teams and technical workshops.
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
-**Languages:**
-<p align="left">
-  <img src="https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-**Others:**
-<p align="left">
-  <img src="https://img.shields.io/badge/Arduino_IDE-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-%23007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  
-  <img src="https://img.shields.io/badge/Autodesk_Fusion-ff7a00?style=for-the-badge&logo=autodesk&logoColor=white" />
-</p>
-
-<p align="left">
-  
-<img src="https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white" /> ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white)
-  
-</p>
-
----
-
-
-
+![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=659AD2)
+![C#](https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=dotnet&logoColor=512BD4)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933)
+![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=FFCA28)
+![Arduino](https://img.shields.io/badge/Arduino-161b22?style=flat-square&logo=arduino&logoColor=00979D)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
+![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624)
+![Autodesk Fusion](https://img.shields.io/badge/Autodesk_Fusion-161b22?style=flat-square&logo=autodesk&logoColor=0696D7)
