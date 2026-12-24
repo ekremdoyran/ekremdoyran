@@ -1,6 +1,6 @@
 ### About Me
 
-Currently in my 3rd year, leading software development for the **TALAY** underwater rocket team and building web applications in team settings. I also founded and lead the **OSTİM Tech Advanced Technology Community**, coordinating student engineering teams and technical workshops.
+Currently in my 3rd year, leading software development for the **TALAY** underwater rocket team and building web applications in team settings. I am also a founding board member and secretary of the **OSTİM Tech Advanced Technology Community**.
 
 ---
 
